@@ -15,7 +15,6 @@ body {
 }
 
 .socials-page {
-    /* border: 3px solid yellow; */
     min-height:100vh;
     display:flex;
     justify-content: center;
@@ -27,7 +26,6 @@ body {
     max-width: 25rem;
     padding: 2em;
     border-radius: 10px;
-    /* border: 3px solid white; */
     background-color: hsl(0, 0%, 16%);
     margin-bottom: 2em;
     text-align: center;
@@ -52,14 +50,10 @@ body {
     width: 100%;
     font-size: 1rem;
     background-color: hsl(0, 0%, 25%);
+    color:white;
     font-weight: 700;
     border-radius: 8px;
     cursor:pointer;
-}
-
-.social-media-link a {
-    text-decoration: none;
-    color: white;
 }
 
 .social-media-link button:hover {
