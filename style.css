@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.socials-page {
+    /* border: 3px solid yellow; */
+    min-height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 25rem;
+    padding: 2em;
+    border-radius: 10px;
+    /* border: 3px solid white; */
+    background-color: hsl(0, 0%, 16%);
+    margin-bottom: 2em;
+}
+
+.card img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    max-width: 25%;
+}
+
+.card h1,
+.card p {
+    text-align: center;
+}
+
+.location {
+    color: hsl(75, 94%, 57%);
+    margin-bottom: 2em;
+    font-weight: 700;
+}
+
+.social-media-link button {
+    margin-bottom: 1em;
+    padding: 1em 0;
+    width: 100%;
+    font-size: 1rem;
+    background-color: hsl(0, 0%, 25%);
+    font-weight: 700;
+    color: white;
+    border-radius: 8px;
+}
+
+.social-media-link button:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+}
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
